@@ -1,28 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080808"/>
-      <stop offset="1" stop-color="#191919"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="line" x1="0" x2="1">
-      <stop stop-color="#777"/>
-      <stop offset=".5" stop-color="#fff"/>
-      <stop offset="1" stop-color="#777"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="320" fill="url(#grid)"/>
-  <circle cx="1010" cy="150" r="190" fill="none" stroke="#fff" stroke-opacity=".08"/>
-  <circle cx="1010" cy="150" r="145" fill="none" stroke="#fff" stroke-opacity=".12"/>
-  <circle cx="1010" cy="150" r="100" fill="none" stroke="#fff" stroke-opacity=".16"/>
-  <path d="M820 260L1120 30M875 300L1175 70" stroke="#fff" stroke-opacity=".12" stroke-width="1"/>
-  <path d="M64 250H1136" stroke="url(#line)" stroke-opacity=".65" stroke-width="1"/>
-  <rect x="64" y="58" width="34" height="3" fill="#fff"/>
-  <text x="64" y="139" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="1">SUJAL BHATTAR</text>
-  <text x="66" y="181" fill="#c8c8c8" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="4">STUDENT DEVELOPER  /  SOFTWARE &amp; AI</text>
-  <text x="66" y="286" fill="#8f8f8f" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="3">LEARN  ·  BUILD  ·  ITERATE</text>
-  <text x="1136" y="286" text-anchor="end" fill="#777" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2">GITHUB / 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07090d"/><stop offset="1" stop-color="#151a22"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
+<circle cx="970" cy="150" r="270" fill="url(#glow)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".16"><circle cx="970" cy="150" r="150"/><circle cx="970" cy="150" r="112"/><circle cx="970" cy="150" r="74"/><path d="M820 150h300M970 0v300M864 44l212 212M1076 44L864 256"/></g>
+<path d="M70 62h42" stroke="#fff" stroke-width="3"/><text x="70" y="150" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-1">SUJAL BHATTAR</text>
+<text x="73" y="194" fill="#c8cdd5" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="3">STUDENT DEVELOPER  /  SOFTWARE &amp; AI</text>
+<text x="73" y="306" fill="#8b949e" font-family="monospace" font-size="13" letter-spacing="2">BUILDING IDEAS INTO WORKING SOFTWARE</text>
+<text x="1125" y="306" text-anchor="end" fill="#8b949e" font-family="monospace" font-size="12">IN / OUT / ITERATE</text>
 </svg>
