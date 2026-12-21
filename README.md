@@ -1,139 +1,96 @@
-<!-- Profile README | SujalBhattar -->
+<!-- Sujal Bhattar | GitHub Profile -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/github-banner.svg" width="100%" alt="Sujal Bhattar | Student Developer"/>
+<img src="./assets/github-banner.svg" width="100%" alt="Sujal Bhattar | Student Developer"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=Student+Developer;Building+software+%2B+exploring+AI;Learning+by+shipping+real+projects" alt="Typing introduction"/>
+<sub>STUDENT DEVELOPER&nbsp; · &nbsp;SOFTWARE & AI&nbsp; · &nbsp;BUILDING IN PUBLIC</sub>
 
-[![GitHub](https://img.shields.io/badge/GitHub-SujalBhattar-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SujalBhattar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujal-bhattar-9b6582392)
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SujalBhattar&style=flat-square&color=555555&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
-
----
-
-## `~/ whoami`
-
-```console
-$ cat about.txt
-```
-
-I'm Sujal, a student developer interested in software engineering, web development, and practical AI. I enjoy taking ideas from rough sketches to working software, then improving the details through experimentation.
-
-- Currently building **web projects and AI-powered tools**
-- Learning and practicing **Python, C, data structures, and problem-solving**
-- Exploring **JavaScript, TypeScript, React, and modern web development**
-- Interested in **LLMs, local AI, intelligent workflows, and automation**
-- Usually learning something new by building it
-
-> Build useful things. Understand how they work. Keep iterating.
-
-## `~/ toolbox`
-
-<div align="center">
-
-[![Tech stack](https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,html,css,tailwind,threejs,git,github,vscode&theme=dark&perline=7)](https://skillicons.dev)
-
-</div>
-
-## `~/ skill radar`
-
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/skill-radar.svg" width="100%" alt="Skill map showing core programming, web development, AI exploration, and developer workflow"/>
-
-<sub>Focus areas are a snapshot of what I'm learning and building, not self-assigned proficiency scores.</sub>
-
----
-
-## `~/ contribution calendar`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" width="100%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/output/snake.svg" alt="Animated contribution snake" width="100%"/>
-
-</div>
-
-<sub>The 3D contribution graph is generated daily by GitHub Actions. The animated snake below is a separate visual.</sub>
-
----
-
-## `~/ the numbers`
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=SujalBhattar&show_icons=true&hide_border=true&rank_icon=github&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&bg_color=0d1117" alt="GitHub statistics"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujalBhattar&layout=compact&hide_border=true&langs_count=8&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=SujalBhattar&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" width="70%"/>
+<a href="https://github.com/SujalBhattar">GitHub</a>
+&nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/sujal-bhattar-9b6582392">LinkedIn</a>
 
 </div>
 
 ---
 
-## `~/ selected work`
+### 01 / About
 
-<div align="center">
+I'm Sujal, a student developer interested in software engineering, web development, and practical AI. I like turning rough ideas into working products, understanding the systems behind them, and refining the details along the way.
 
-<a href="https://github.com/SujalBhattar/ForensicQuery">
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/project-forensicquery.svg" width="100%" alt="ForensicQuery project card"/>
-</a>
+- Learning: Python, C, data structures, JavaScript and TypeScript
+- Exploring: React, modern web development, LLMs and local AI
+- Interested in: developer tools, intelligent workflows and useful software
 
-**[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)**
+### 02 / Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[ForensicQuery ↗](https://github.com/SujalBhattar/ForensicQuery)**
 
 An evidence-intelligence workspace for searching case documents, asking cross-document questions, and tracing answers back to source passages.
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-<a href="https://github.com/SujalBhattar/MakeForYou-Website">
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/project-makeforyou.svg" width="100%" alt="MakeForYou project card"/>
-</a>
+**[MakeForYou ↗](https://github.com/SujalBhattar/MakeForYou-Website)**
 
-**[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** · [Live site](https://makeforyou.vercel.app/)
+A creative-studio website with an editorial visual identity, interactive visuals, project showcases and an enquiry flow.
 
-A creative-studio website with an editorial visual identity, interactive Three.js visuals, project showcases, and an enquiry flow.
+[Live site](https://makeforyou.vercel.app/)
 
-<br/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/SujalBhattar/Sujal-Academy">
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/project-sujal-academy.svg" width="100%" alt="Sujal Academy project card"/>
-</a>
-
-**[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** · [Live site](https://sujal-academy.vercel.app/)
+**[Sujal Academy ↗](https://github.com/SujalBhattar/Sujal-Academy)**
 
 An education-focused platform for programming content and interactive learning experiences.
 
-<br/>
+[Live site](https://sujal-academy.vercel.app/)
 
-<a href="https://github.com/SujalBhattar/AfterHours-Website">
-<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/project-afterhours.svg" width="100%" alt="AfterHours project card"/>
-</a>
+</td>
+<td width="50%" valign="top">
 
-**[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** · [Live site](https://afterhoursarcade.vercel.app/)
+**[AfterHours ↗](https://github.com/SujalBhattar/AfterHours-Website)**
 
 An interactive digital playground featuring immersive visuals and four mini experiences.
 
-</div>
+[Live site](https://afterhoursarcade.vercel.app/)
 
----
+</td>
+</tr>
+</table>
 
-## `~/ beyond the code`
-
-Hackathons, side projects, exploring new tools, and finding interesting problems worth solving. I value the process as much as the final build: experiment, debug, learn, repeat.
+### 03 / Toolbox
 
 <div align="center">
 
-**Learn consistently. Build thoughtfully. Improve with every iteration.**
+[![Skills](https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,html,css,tailwind,threejs,git,github,vscode&theme=dark&perline=7)](https://skillicons.dev)
 
-`01100010 01110101 01101001 01101100 01100100 00100000 01101101 01101111 01110010 01100101`
+</div>
+
+### 04 / Activity
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
+
+</div>
+
+<sub>Contribution graph generated daily with GitHub Actions.</sub>
+
+---
+
+<div align="center">
+
+<sub>LEARN CONSISTENTLY&nbsp; · &nbsp;BUILD THOUGHTFULLY&nbsp; · &nbsp;ITERATE OFTEN</sub>
 
 </div>
