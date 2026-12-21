@@ -1,0 +1,33 @@
+{
+  "title": "Skill Radar",
+  "axes": [
+    {
+      "label": "Python",
+      "value": 58
+    },
+    {
+      "label": "Web Development",
+      "value": 62
+    },
+    {
+      "label": "JavaScript",
+      "value": 55
+    },
+    {
+      "label": "TypeScript",
+      "value": 42
+    },
+    {
+      "label": "AI & LLMs",
+      "value": 48
+    },
+    {
+      "label": "Problem Solving",
+      "value": 45
+    },
+    {
+      "label": "C",
+      "value": 40
+    }
+  ]
+}
