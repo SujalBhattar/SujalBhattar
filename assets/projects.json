@@ -1,0 +1,24 @@
+{
+  "projects": [
+    {
+      "repo": "ForensicQuery",
+      "name": "ForensicQuery",
+      "description": "Evidence intelligence and source-grounded document exploration for structured forensic research."
+    },
+    {
+      "repo": "MakeForYou-Website",
+      "name": "MakeForYou",
+      "description": "A creative studio website with interactive visuals and a polished web experience."
+    },
+    {
+      "repo": "Sujal-Academy",
+      "name": "Sujal Academy",
+      "description": "A programming learning platform with educational content and interactive experiences."
+    },
+    {
+      "repo": "AfterHours-Website",
+      "name": "AfterHours",
+      "description": "An interactive playground featuring four small web experiences."
+    }
+  ]
+}
