@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Sujal Bhattar
+<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/github-banner.svg" alt="Sujal Bhattar | Student Developer" width="100%" />
 
 ### Student Developer · AI & Software Development
 
@@ -27,17 +27,27 @@ I'm a student developer interested in software engineering, web development, and
 
 | Project | Overview |
 | --- | --- |
-| **MakeForYou** | A responsive creative-studio website with an editorial visual identity, interactive Three.js background, project showcases, and an enquiry form. |
-| **Sujal Academy** | An education-focused website project. [Visit the website](https://sujal-academy.vercel.app/). |
-| [ForensicQuery](https://github.com/SujalBhattar/HackDays-Hackathon) | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
+| **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** | A responsive creative-studio website with an editorial visual identity, interactive Three.js background, project showcases, and an enquiry form. |
+| **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** | An education-focused website project with programming content and interactive learning features. [Visit the website](https://sujal-academy.vercel.app/). |
+| **[ForensicQuery](https://github.com/SujalBhattar/HackDays-Hackathon)** | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
+| **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** | An interactive digital playground featuring immersive visuals and four mini experiences. |
 
-## Tech & Tools
+## Tech Stack
 
-**Languages:** Python, C, JavaScript, TypeScript
+<div align="center">
 
-**Currently exploring:** Data Structures & Algorithms, web development, AI/LLM applications
+![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-181818?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-181818?style=for-the-badge&logo=next.js&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-181818?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=white)
 
-**Tools & frameworks:** Git, GitHub, Streamlit, Ollama, React, Next.js, Three.js
+</div>
+
+**Currently exploring:** Data Structures & Algorithms, web development, and AI/LLM applications.
 
 ## Beyond the Code
 
