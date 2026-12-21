@@ -29,7 +29,7 @@ I'm a student developer interested in software engineering, web development, and
 | --- | --- |
 | **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** | A responsive creative-studio website with an editorial visual identity, interactive Three.js background, project showcases, and an enquiry form. |
 | **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** | An education-focused website project with programming content and interactive learning features. [Visit the website](https://sujal-academy.vercel.app/). |
-| **[ForensicQuery](https://github.com/SujalBhattar/HackDays-Hackathon)** | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
+| **[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
 | **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** | An interactive digital playground featuring immersive visuals and four mini experiences. |
 
 ## Tech Stack
