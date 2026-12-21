@@ -6,7 +6,7 @@
 
 ### Student Developer · AI & Software Development
 
-Building useful software, experimenting with local AI, and learning by shipping projects.
+Building useful software, experimenting with ideas, and learning by shipping projects.
 
 [GitHub](https://github.com/SujalBhattar) · [LinkedIn](https://www.linkedin.com/in/sujal-bhattar-9b6582392)
 
@@ -16,28 +16,28 @@ Building useful software, experimenting with local AI, and learning by shipping 
 
 ## About
 
-I'm a student developer interested in software engineering and practical AI applications. I enjoy turning ideas into working projects, exploring how systems fit together, and improving through hands-on building.
+I'm a student developer interested in software engineering, web development, and practical technology. I enjoy turning ideas into working projects, learning how systems fit together, and improving through hands-on building.
 
 - Currently strengthening **Python, DSA, and problem-solving**
-- Exploring **AI-powered applications** and **web development**
-- Interested in building practical tools with a focus on usefulness, reliability, and clear evidence
-- Open to learning, collaborating, and taking on beginner-friendly challenges
+- Exploring **web development** and **AI-powered applications**
+- Interested in building practical projects with thoughtful design and useful functionality
+- Open to learning, collaborating, and taking on new challenges
 
-## Featured Projects
+## Selected Projects
 
-| Project | What it does |
+| Project | Overview |
 | --- | --- |
-| [NoticeSaathi](https://github.com/SujalBhattar/NoticeSaathi) | A student-focused academic notice workspace with PDF extraction, local-AI explanations, grounded Q&A, deadline detection, and task tracking. |
+| **MakeForYou** | A responsive creative-studio website with an editorial visual identity, interactive Three.js background, project showcases, and an enquiry form. |
+| **Sujal Academy** | An education-focused website project. [Visit the website](https://sujal-academy.vercel.app/). |
 | [ForensicQuery](https://github.com/SujalBhattar/HackDays-Hackathon) | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
-| [MeetFlow](https://github.com/SujalBhattar/MeetFlow) | A local-AI meeting assistant that extracts decisions and action items, flags conflicting decisions, and helps teams follow through. |
 
 ## Tech & Tools
 
 **Languages:** Python, C, JavaScript, TypeScript
 
-**Currently exploring:** Data Structures & Algorithms, AI/LLM applications, web development
+**Currently exploring:** Data Structures & Algorithms, web development, AI/LLM applications
 
-**Tools & frameworks:** Git, GitHub, Streamlit, Ollama, React, Next.js
+**Tools & frameworks:** Git, GitHub, Streamlit, Ollama, React, Next.js, Three.js
 
 ## Beyond the Code
 
