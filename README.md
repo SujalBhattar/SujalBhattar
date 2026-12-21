@@ -4,9 +4,13 @@
 
 <img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/github-banner.svg" alt="Sujal Bhattar | Student Developer" width="100%" />
 
-### Student Developer · Software & AI
+<br />
 
-I build web experiences, explore AI, and learn by turning ideas into working software.
+### `~/ whoami`
+
+**Student Developer · Software Engineering · AI**
+
+Building useful things, exploring how systems work, and learning by shipping projects.
 
 [GitHub](https://github.com/SujalBhattar) · [LinkedIn](https://www.linkedin.com/in/sujal-bhattar-9b6582392)
 
@@ -14,47 +18,63 @@ I build web experiences, explore AI, and learn by turning ideas into working sof
 
 ---
 
-## About Me
+## `~/ about`
 
-I'm a student developer interested in software engineering, web development, and practical AI. I enjoy experimenting with ideas, understanding how things work under the hood, and improving through hands-on projects.
+I'm a student developer interested in software engineering, web development, and practical AI. I like taking ideas from rough sketches to working software, then refining the details.
 
-- Strengthening my **Python, data structures, and problem-solving** skills
-- Building with **JavaScript, React, and modern web technologies**
-- Exploring **AI and LLM-powered applications**
-- Learning through projects, hackathons, and consistent practice
+- Strengthening **Python, C, data structures, and problem-solving**
+- Building with **JavaScript, TypeScript, React, and modern web tools**
+- Exploring **AI, LLM-powered applications, and intelligent workflows**
+- Learning through **hands-on projects, hackathons, and experimentation**
 
-## Selected Projects
-
-| Project | What it is |
-| --- | --- |
-| **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** · [Live site](https://makeforyou.vercel.app/) | A responsive creative-studio website with an editorial visual identity, interactive Three.js visuals, project showcases, and an enquiry form. |
-| **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** · [Live site](https://sujal-academy.vercel.app/) | An education-focused platform featuring programming content and interactive learning experiences. |
-| **[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** | An evidence-intelligence workspace for searching case documents, asking cross-document questions, and inspecting the source passages behind answers. |
-| **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** · [Live site](https://afterhoursarcade.vercel.app/) | An interactive digital playground featuring immersive visuals and four mini experiences. |
-
-## Technologies
+## `~/ toolbox`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-181818?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-181818?style=for-the-badge&logo=next.js&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-181818?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,html,css,tailwind,threejs,git,github,vscode&theme=dark&perline=7)](https://skillicons.dev)
 
 </div>
 
-## Beyond the Code
+## `~/ selected-work`
 
-Hackathons, experimenting with new tools, and building things that make an idea feel real.
+| Project | What I'm building |
+| --- | --- |
+| **[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** | An evidence-intelligence workspace for searching case documents, asking cross-document questions, and tracing answers back to source passages. |
+| **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** · [Live](https://makeforyou.vercel.app/) | A creative-studio website with an editorial visual identity, interactive Three.js visuals, project showcases, and an enquiry flow. |
+| **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** · [Live](https://sujal-academy.vercel.app/) | An education-focused platform for programming content and interactive learning experiences. |
+| **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** · [Live](https://afterhoursarcade.vercel.app/) | An interactive digital playground featuring immersive visuals and four mini experiences. |
+
+## `~/ github-stats`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SujalBhattar&show_icons=true&hide_border=true&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&bg_color=0d1117" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujalBhattar&layout=compact&hide_border=true&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=SujalBhattar&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" width="70%" />
+
+</div>
+
+## `~/ contribution-activity`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SujalBhattar&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+## `~/ beyond-the-code`
+
+Hackathons, building side projects, exploring new tools, and finding interesting problems worth solving.
 
 ---
 
 <div align="center">
 
-*Learn consistently. Build thoughtfully. Improve with every iteration.*
+**Learn consistently. Build thoughtfully. Improve with every iteration.**
+
+<sub>`01100010 01110101 01101001 01101100 01100100 00100000 01101101 01101111 01110010 01100101`</sub>
 
 </div>
