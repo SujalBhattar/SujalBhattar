@@ -20,24 +20,24 @@ I'm a student developer interested in software engineering and practical AI appl
 
 - Currently strengthening **Python, DSA, and problem-solving**
 - Exploring **AI-powered applications** and **web development**
-- Interested in building practical tools with a focus on usefulness and clarity
+- Interested in building practical tools with a focus on usefulness, reliability, and clear evidence
 - Open to learning, collaborating, and taking on beginner-friendly challenges
 
 ## Featured Projects
 
 | Project | What it does |
 | --- | --- |
-| [NoticeSaathi](https://github.com/SujalBhattar/NoticeSaathi) | An AI-powered academic notice assistant that helps turn institutional notices into clearer, more useful information. |
-| [MeetFlow](https://github.com/SujalBhattar/MeetFlow) | A local-AI meeting-to-execution project exploring how meeting information can become actionable follow-ups. |
-| [HackDays-Hackathon](https://github.com/SujalBhattar/HackDays-Hackathon) | A hackathon project focused on document-grounded question answering and evidence-oriented information retrieval. |
+| [NoticeSaathi](https://github.com/SujalBhattar/NoticeSaathi) | A student-focused academic notice workspace with PDF extraction, local-AI explanations, grounded Q&A, deadline detection, and task tracking. |
+| [ForensicQuery](https://github.com/SujalBhattar/HackDays-Hackathon) | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
+| [MeetFlow](https://github.com/SujalBhattar/MeetFlow) | A local-AI meeting assistant that extracts decisions and action items, flags conflicting decisions, and helps teams follow through. |
 
 ## Tech & Tools
 
-**Languages:** Python, C, JavaScript
+**Languages:** Python, C, JavaScript, TypeScript
 
 **Currently exploring:** Data Structures & Algorithms, AI/LLM applications, web development
 
-**Tools:** Git, GitHub, Streamlit, Ollama
+**Tools & frameworks:** Git, GitHub, Streamlit, Ollama, React, Next.js
 
 ## Beyond the Code
 
