@@ -1,81 +1,40 @@
-<!-- Sujal Bhattar | GitHub Profile -->
-
 <div align="center">
 
-<img src="./assets/github-banner.svg" width="100%" alt="Sujal Bhattar | Student Developer"/>
+<a href="https://github.com/SujalBhattar">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=620&lines=Sujal+Bhattar;Student+Developer;AI+%26+Web+Builder;Learning+by+Building;Turning+Ideas+Into+Working+Software" alt="typing banner">
+</a>
 
-<br/>
+<br>
 
-<p>
-  <a href="https://github.com/SujalBhattar">GITHUB</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/sujal-bhattar-9b6582392">LINKEDIN</a>
-</p>
+<a href="https://www.linkedin.com/in/sujal-bhattar-9b6582392"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/SujalBhattar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<img src="https://komarev.com/ghpvc/?username=SujalBhattar&style=flat&color=ffffff&label=profile+views" alt="profile views">
 
 </div>
 
 ---
 
-## ABOUT
+## `~/` whoami
 
-I'm Sujal, a student developer exploring software engineering, web development and practical AI. I enjoy building things that solve real problems, experimenting with new tools, and learning by shipping projects.
+```console
+$ cat about.txt
+```
 
-- **Currently learning:** Python, C, data structures, JavaScript and TypeScript
-- **Building with:** React, modern web technologies and local AI tools
-- **Interested in:** intelligent workflows, developer tools and useful software
+Hi, I'm **Sujal**, a student developer exploring software engineering, web development and practical AI. I enjoy turning ideas into useful software, experimenting with new tools, and learning by shipping projects.
 
-> Curious by default. Build, test, learn, repeat.
+- Currently building **web apps, AI-powered tools and developer-focused projects.**
+- Learning: **Python, C, data structures, JavaScript, TypeScript and software engineering fundamentals.**
+- Interested in: **AI systems, full-stack development, automation and problem solving.**
+- Based in **India**.
 
-## SELECTED WORK
-
-<div align="center">
-
-<a href="https://github.com/SujalBhattar/ForensicQuery"><img src="./assets/project-forensicquery.svg" width="100%" alt="ForensicQuery project"/></a>
-**[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** · Evidence intelligence and source-grounded document exploration.
-
-<br/>
-
-<a href="https://github.com/SujalBhattar/MakeForYou-Website"><img src="./assets/project-makeforyou.svg" width="100%" alt="MakeForYou project"/></a>
-**[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** · Creative studio website with interactive visuals. [Visit live site](https://makeforyou.vercel.app/)
-
-<br/>
-
-<a href="https://github.com/SujalBhattar/Sujal-Academy"><img src="./assets/project-sujal-academy.svg" width="100%" alt="Sujal Academy project"/></a>
-**[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** · Programming content and interactive learning. [Visit live site](https://sujal-academy.vercel.app/)
-
-<br/>
-
-<a href="https://github.com/SujalBhattar/AfterHours-Website"><img src="./assets/project-afterhours.svg" width="100%" alt="AfterHours project"/></a>
-**[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** · An interactive playground with four mini experiences. [Visit live site](https://afterhoursarcade.vercel.app/)
-
-</div>
-
-## TOOLBOX
+<br>
 
 <div align="center">
 
-<img src="./assets/skill-radar.svg" width="100%" alt="Current technology focus areas"/>
+## `~/` toolbox
 
-<br/><br/>
-
-[![Tech stack](https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,html,css,tailwind,threejs,git,github,vscode&theme=dark&perline=7)](https://skillicons.dev)
-
-</div>
-
-## GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=SujalBhattar&show_icons=true&hide_border=true&rank_icon=github&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&bg_color=0d1117" height="170" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujalBhattar&layout=compact&hide_border=true&langs_count=7&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117" height="170" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=SujalBhattar&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" width="75%" alt="GitHub contribution streak"/>
+<img src="https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,html,css,tailwind,threejs,git,github,vscode&perline=7" alt="tech stack">
 
 </div>
 
@@ -83,6 +42,142 @@ I'm Sujal, a student developer exploring software engineering, web development a
 
 <div align="center">
 
-**LEARN CONSISTENTLY · BUILD THOUGHTFULLY · ITERATE OFTEN**
+## `~/` skill radar
+
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
+  <img src="assets/radar-dark.svg" width="400" alt="self-assessed skill radar">
+</picture>
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+  <img src="assets/radar-langs-dark.svg" width="400" alt="GitHub language radar">
+</picture>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` contribution calendar
+
+<!-- Generated by .github/workflows/metrics.yml using lowlighter/metrics -->
+<img src="assets/metrics.isocalendar.svg" width="90%" alt="3D isometric GitHub contribution calendar">
+
+<br><br>
+
+<!-- Generated by .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/output/snake.svg">
+  <img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/output/snake.svg" width="100%" alt="snake eating the contribution graph">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` the numbers
+
+<!-- Self-hosted SVG cards generated by scripts/cards.py -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
+  <img src="assets/card-stats-dark.svg" width="480" alt="GitHub statistics">
+</picture>
+
+<br>
+
+<img src="assets/metrics.languages.svg" height="165" alt="most used languages">
+
+<br><br>
+
+<img src="assets/metrics.achievements.svg" width="90%" alt="GitHub achievements">
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` selected work
+
+<table>
+<tr>
+<td width="50%">
+  <a href="https://github.com/SujalBhattar/ForensicQuery">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-ForensicQuery-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-ForensicQuery-light.svg">
+      <img src="assets/card-ForensicQuery-dark.svg" width="420" alt="ForensicQuery project card">
+    </picture>
+  </a>
+</td>
+<td width="50%">
+  <a href="https://github.com/SujalBhattar/MakeForYou-Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-MakeForYou-Website-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-MakeForYou-Website-light.svg">
+      <img src="assets/card-MakeForYou-Website-dark.svg" width="420" alt="MakeForYou project card">
+    </picture>
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+  <a href="https://github.com/SujalBhattar/Sujal-Academy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-Sujal-Academy-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-Sujal-Academy-light.svg">
+      <img src="assets/card-Sujal-Academy-dark.svg" width="420" alt="Sujal Academy project card">
+    </picture>
+  </a>
+</td>
+<td width="50%">
+  <a href="https://github.com/SujalBhattar/AfterHours-Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-AfterHours-Website-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-AfterHours-Website-light.svg">
+      <img src="assets/card-AfterHours-Website-dark.svg" width="420" alt="AfterHours project card">
+    </picture>
+  </a>
+</td>
+</tr>
+</table>
+
+<sub>
+
+| project | description | stack |
+|---|---|---|
+| **[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** | Evidence intelligence and source-grounded document exploration | `Python` `AI` |
+| **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** | Creative studio website with interactive visuals | `Web` `Frontend` |
+| **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** | Programming content and interactive learning | `Web` `Education` |
+| **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** | Interactive playground with four mini experiences | `JavaScript` `Web` |
+
+</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>`01110100 01101000 01100001 01101110 01101011 01110011 00100000 01100110 01101111 01110010 00100000 01110011 01100011 01110010 01101111 01101100 01101100 01101001 01101110 01100111`</sub>
 
 </div>
