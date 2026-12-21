@@ -53,7 +53,7 @@ I'm Sujal, a student developer interested in software engineering, web developme
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/ffffff/SujalBhattar" alt="Sujal's GitHub contribution calendar" width="100%"/>
+<img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" width="100%"/>
 
 <br/>
 
@@ -61,7 +61,7 @@ I'm Sujal, a student developer interested in software engineering, web developme
 
 </div>
 
-<sub>The contribution snake is generated daily by a GitHub Actions workflow in this profile repository. Its first animation may appear after the workflow runs successfully.</sub>
+<sub>The 3D contribution graph is generated daily by GitHub Actions. The animated snake below is a separate visual.</sub>
 
 ---
 
