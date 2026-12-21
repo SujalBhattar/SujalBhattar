@@ -10,8 +10,6 @@
   <a href="https://github.com/SujalBhattar">GITHUB</a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/sujal-bhattar-9b6582392">LINKEDIN</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:">SAY HELLO</a>
 </p>
 
 </div>
