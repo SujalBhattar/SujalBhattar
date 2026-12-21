@@ -4,9 +4,9 @@
 
 <img src="https://raw.githubusercontent.com/SujalBhattar/SujalBhattar/main/assets/github-banner.svg" alt="Sujal Bhattar | Student Developer" width="100%" />
 
-### Student Developer · AI & Software Development
+### Student Developer · Software & AI
 
-Building useful software, experimenting with ideas, and learning by shipping projects.
+I build web experiences, explore AI, and learn by turning ideas into working software.
 
 [GitHub](https://github.com/SujalBhattar) · [LinkedIn](https://www.linkedin.com/in/sujal-bhattar-9b6582392)
 
@@ -14,25 +14,25 @@ Building useful software, experimenting with ideas, and learning by shipping pro
 
 ---
 
-## About
+## About Me
 
-I'm a student developer interested in software engineering, web development, and practical technology. I enjoy turning ideas into working projects, learning how systems fit together, and improving through hands-on building.
+I'm a student developer interested in software engineering, web development, and practical AI. I enjoy experimenting with ideas, understanding how things work under the hood, and improving through hands-on projects.
 
-- Currently strengthening **Python, DSA, and problem-solving**
-- Exploring **web development** and **AI-powered applications**
-- Interested in building practical projects with thoughtful design and useful functionality
-- Open to learning, collaborating, and taking on new challenges
+- Strengthening my **Python, data structures, and problem-solving** skills
+- Building with **JavaScript, React, and modern web technologies**
+- Exploring **AI and LLM-powered applications**
+- Learning through projects, hackathons, and consistent practice
 
 ## Selected Projects
 
-| Project | Overview |
+| Project | What it is |
 | --- | --- |
-| **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** | A responsive creative-studio website with an editorial visual identity, interactive Three.js background, project showcases, and an enquiry form. |
-| **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** | An education-focused website project with programming content and interactive learning features. [Visit the website](https://sujal-academy.vercel.app/). |
-| **[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** | An evidence-intelligence workspace for searching fictional case files, asking cross-document questions, and inspecting source passages behind answers. |
-| **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** | An interactive digital playground featuring immersive visuals and four mini experiences. |
+| **[MakeForYou](https://github.com/SujalBhattar/MakeForYou-Website)** · [Live site](https://makeforyou.vercel.app/) | A responsive creative-studio website with an editorial visual identity, interactive Three.js visuals, project showcases, and an enquiry form. |
+| **[Sujal Academy](https://github.com/SujalBhattar/Sujal-Academy)** · [Live site](https://sujal-academy.vercel.app/) | An education-focused platform featuring programming content and interactive learning experiences. |
+| **[ForensicQuery](https://github.com/SujalBhattar/ForensicQuery)** | An evidence-intelligence workspace for searching case documents, asking cross-document questions, and inspecting the source passages behind answers. |
+| **[AfterHours](https://github.com/SujalBhattar/AfterHours-Website)** · [Live site](https://afterhoursarcade.vercel.app/) | An interactive digital playground featuring immersive visuals and four mini experiences. |
 
-## Tech Stack
+## Technologies
 
 <div align="center">
 
@@ -47,11 +47,9 @@ I'm a student developer interested in software engineering, web development, and
 
 </div>
 
-**Currently exploring:** Data Structures & Algorithms, web development, and AI/LLM applications.
-
 ## Beyond the Code
 
-Hackathons, learning new technologies, and building projects that solve real problems.
+Hackathons, experimenting with new tools, and building things that make an idea feel real.
 
 ---
 
